@@ -1,5 +1,4 @@
-# For reference only
-Implementations of Simple Binary Encoding have not been independently tested for standards compliance. It is each user's responsibility to assess suitability. This does not constitute and endorsement by FIX Trading Community.
+_For reference only_. Implementations of Simple Binary Encoding have not been independently tested for standards compliance. It is each user's responsibility to assess suitability. This does not constitute and endorsement by FIX Trading Community.
 
 ## real-logic/simple-binary-encoding
 Updated Sept. 27, 2015

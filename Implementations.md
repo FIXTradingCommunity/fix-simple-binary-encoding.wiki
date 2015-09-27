@@ -1,4 +1,4 @@
-_For reference only_. Implementations of Simple Binary Encoding have not been independently tested for standards compliance. It is each user's responsibility to assess suitability. This does not constitute and endorsement by FIX Trading Community.
+_For reference only_. This does not constitute an endorsement by FIX Trading Community. Implementations of Simple Binary Encoding have not been independently tested for standards compliance. It is each user's responsibility to assess suitability. 
 
 ## real-logic/simple-binary-encoding
 Updated Sept. 27, 2015
@@ -9,4 +9,4 @@ Source: GitHub project [real-logic/simple-binary-encoding](https://github.com/re
 
 License: Apache License, Version 2.0
 
-Standards compliance: SBE 1.0 RC2
+Standard compliance: SBE 1.0 RC2

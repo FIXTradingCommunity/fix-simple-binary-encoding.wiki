@@ -21,3 +21,14 @@ Source: GitHub project [tfgm/sbedecoder](https://github.com/tfgm/sbedecoder)
 License: None specified
 
 Standard compliance: ?
+
+## bwsoft/iris
+Updated Sept. 19, 2016
+
+Language: Java
+
+Source: GitHub project [bwsoft/iris](https://github.com/bwsoft/iris)
+
+License: Apache 2.0
+
+Standard compliance: RC2
